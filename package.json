@@ -1,0 +1,33 @@
+{
+  "name": "e-pharmacy-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "dev": "node --watch --env-file-if-exists=.env src/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realisticsergio/E-Pharmacy-server.git"
+  },
+  "keywords": [],
+  "author": "Shambir Serhiy <realistic.sergio@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/realisticsergio/E-Pharmacy-server/issues"
+  },
+  "homepage": "https://github.com/realisticsergio/E-Pharmacy-server#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
