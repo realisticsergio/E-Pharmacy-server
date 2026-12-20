@@ -19,7 +19,11 @@ const connectDB = async () => {
   applyDnsServers();
   mongoose.set('strictQuery', true);
 
-  await mongoose.connect(uri, { serverSelectionTimeoutMS: 10000 });
+  // MONGODB_DB_NAME overrides the database in the URI (seeded data lives in `e-pharmacy`).
+  await mongoose.connect(uri, {
+    serverSelectionTimeoutMS: 10000,
+    dbName: process.env.MONGODB_DB_NAME || undefined,
+  });
   console.log(`MongoDB connected: ${mongoose.connection.name}`);
 };
 
