@@ -1,6 +1,7 @@
 const express = require('express');
 const cors = require('cors');
 
+const userRoutes = require('./routes/userRoutes');
 const notFoundHandler = require('./middlewares/notFoundHandler');
 const errorHandler = require('./middlewares/errorHandler');
 
@@ -18,7 +19,7 @@ app.get('/health', (req, res) => {
   res.status(200).json({ status: 'ok' });
 });
 
-// API routes are mounted here in later stages.
+app.use('/api/user', userRoutes);
 
 app.use(notFoundHandler);
 app.use(errorHandler);
